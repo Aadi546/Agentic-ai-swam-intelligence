@@ -1,0 +1,19 @@
+{
+  "source": "local",
+  "full_name": "own/python-service",
+  "local_root": "C:/path/to/your/git/repository",
+  "installation_id": 1,
+  "branch": "main",
+  "enabled": false,
+  "allowed_paths": ["src", "tests"],
+  "service_command": ["python", "src/service.py"],
+  "service_port": 9001,
+  "host_port": 9001,
+  "packages": [{
+    "path": ".",
+    "language": "python",
+    "image": "localhost/repair-python:approved",
+    "checks": [["python", "-m", "pytest", "tests", "-q"]],
+    "test_paths": ["tests"]
+  }]
+}

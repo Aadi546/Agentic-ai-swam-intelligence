@@ -1,0 +1,11 @@
+.env
+*.pem
+*.key
+.git
+.codex
+.agents
+.aws
+data
+.venv
+node_modules
+__pycache__

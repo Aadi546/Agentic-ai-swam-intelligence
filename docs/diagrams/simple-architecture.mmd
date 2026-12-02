@@ -1,0 +1,14 @@
+flowchart TD
+      User[Developer] --> UI[Streamlit website: four views]
+      UI --> Backend[FastAPI + durable queue + worker / collectors]
+      GitHub[GitHub source, changes and failures] --> Backend
+      Logs[Explicitly connected application logs] --> Backend
+      Backend --> Agents[LangGraph specialist team: hypothesis, retrieval, tests, authors A/B, review]
+      Agents <--> RAG[Chroma + SQLite FTS + local embeddings: cited evidence]
+      Agents <--> Sandbox[Podman: prepare dependencies and run offline checks]
+      Agents <--> Models[Model gateway: Ollama / Groq / Gemini]
+      Agents <--> State[SQLite checkpoints + local artifacts]
+      Agents -->|No eligible repair| Report[Report findings and limitations]
+      Agents -->|Verified and accepted repair| Approval[Human reviews exact patch]
+      Approval -->|Source matches and approval valid| PR[Fork branch + draft upstream PR]
+      Approval -->|Changed source / permissions failure| Blocked[Publication blocked]

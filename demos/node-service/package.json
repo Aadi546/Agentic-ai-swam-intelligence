@@ -1,0 +1,9 @@
+{
+  "name": "repair-demo-inventory",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node src/service.js",
+    "test": "node --test tests/*.test.js"
+  }
+}

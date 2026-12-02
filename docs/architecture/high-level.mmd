@@ -1,0 +1,63 @@
+flowchart TB
+    User["Developer / professor"] --> UI["Streamlit workbench<br/>Repositories · Investigation · Comparison · Approval"]
+    GitHub["Public GitHub repositories<br/>Source · commits · issues · PRs · failed CI"]
+    Logs["Explicitly connected application logs"]
+
+    subgraph Local["Local application — API, worker, collector and dashboard"]
+        UI --> API["FastAPI control API<br/>Server-side authentication and repository permissions"]
+        GitHub --> Import["GitHub importer and discovery<br/>Exact commit SHA · manifests · bounded history"]
+        GitHub --> Watch["Monitor services — deterministic<br/>GitHub polling / installed-App webhooks · runtime collector"]
+        Logs --> Watch
+        API --> Queue["Durable jobs and incidents<br/>Single worker · deduplication · cancel / archive"]
+        Watch --> Queue
+        Queue --> Import
+        Import --> Prepare["Runtime adapters and environment preparation<br/>Python · JS/TS · C++ · controlled registry proxy"]
+        Prepare --> Baseline["Offline baseline checks and discovery assessment"]
+        Baseline -->|"Evidence-backed finding / reported failure"| Team
+        Baseline -->|"No confirmed defect / unsupported environment"| Report["Analysis report and explicit limitations"]
+
+        subgraph Team["LangGraph specialist workflow — sequential model calls by default"]
+            Triage["Triage"] --> H["Hypothesis Agent<br/>Competing causes and evidence ledger"]
+            H -->|"Evidence needed"| R["Retrieval Agent<br/>Choose tools, rewrite queries, follow clues"]
+            R -->|"Observed evidence"| H
+            H -->|"Supported cause"| Test["Test Agent<br/>Reproduction and frozen shared tests"]
+            Test --> A["Remediation Agent A"]
+            Test --> B["Remediation Agent B<br/>Isolated author context"]
+            Review["Independent Review Agent"]
+            Select["Deterministic selector<br/>Only verified, accepted candidates"]
+            Review --> Select
+            Review -. "Revision / more evidence" .-> H
+        end
+
+        Import --> Index["Evidence ingestion and local embeddings<br/>Code · docs · bounded GitHub history · incident outcomes"]
+        Index --> RAG[("Chroma vectors + SQLite FTS<br/>Hybrid ranking · SHA-scoped citations")]
+        R <-->|"Queries / cited excerpts"| RAG
+        R -->|"Approved diagnostic tests"| Sandbox
+        A --> Sandbox["Podman verifier — deterministic<br/>Credential-free · unprivileged · offline · resource limited"]
+        B --> Sandbox
+        Prepare -->|"Cached immutable environment image"| Sandbox
+        Sandbox -->|"Actual before / after check results"| Review
+        Sandbox -->|"Diagnostic observations"| H
+        Select -->|"No eligible repair"| Report
+        Select -->|"Eligible exact patch"| Approval["Human approval gate<br/>Exact patch hash + base SHA + destination"]
+        Approval --> Publish["Publication service<br/>Recheck hash / upstream SHA · idempotent branch / PR"]
+        Publish --> Draft["GitHub fork branch and draft PR<br/>No automatic merge or deployment"]
+        Publish -->|"Stale source / permissions failure"| Report
+        Approval --> Download["Downloadable patch and verification evidence"]
+        Report --> UI
+        Approval --> UI
+
+        Team <-->|"Structured model requests / JSON results"| Gateway["Model gateway<br/>Budgets · schema validation · quota handling · no paid fallback"]
+        Gateway --> Ollama["Ollama — local inference"]
+
+        State[("SQLite + local artifacts<br/>Jobs · checkpoints · events · quotas · approval records<br/>Snapshots · frozen tests · diffs · results · incident memory")]
+        Queue <--> State
+        Team <--> State
+        Report --> State
+        Publish --> State
+        Secrets["Server-side credentials<br/>.env / GitHub CLI credential store / optional GitHub App"]
+        Secrets -.-> API
+        Secrets -.-> Gateway
+        Secrets -.-> Publish
+    end
+    Gateway --> Cloud["Groq / Gemini — external API, optional<br/>Per-repository permission and free-tier configuration"]

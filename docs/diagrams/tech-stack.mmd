@@ -1,0 +1,11 @@
+flowchart LR
+      Platform[Autonomous AI SRE Swarm]
+      Platform --> UI[Streamlit: forms, timeline, diffs, approval]
+      Platform --> API[FastAPI + Uvicorn + Pydantic + HTTPX: typed API and communication]
+      Platform --> Agents[Python + LangGraph: specialist workflow and checkpoints]
+      Platform --> Models[Ollama local / Groq or Gemini optional: model inference]
+      Platform --> RAG[Chroma + SQLite FTS + local nomic embeddings: hybrid retrieval]
+      Platform --> State[SQLite + local artifacts: durable history and evidence]
+      Platform --> Runtime[Podman + Python / Node / GCC / CMake: isolated execution]
+      Platform --> GitHub[REST API + CLI + optional App: source, monitoring and draft PRs]
+      Platform --> Quality[dotenv + PyJWT + cryptography + pytest + Ruff: configuration, auth and quality]

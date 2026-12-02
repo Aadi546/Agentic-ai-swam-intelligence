@@ -1,0 +1,18 @@
+{
+  "full_name": "YOUR_ACCOUNT/YOUR_NODE_REPOSITORY",
+  "installation_id": 1,
+  "branch": "main",
+  "enabled": false,
+  "cloud_allowed": false,
+  "publication_enabled": false,
+  "ci_spending_confirmed": false,
+  "allowed_paths": ["src", "tests"],
+  "workflows": ["Tests"],
+  "packages": [{
+    "path": ".",
+    "language": "node",
+    "image": "localhost/repair-node:approved",
+    "checks": [["npm", "test"], ["npm", "run", "build"]],
+    "test_paths": ["tests"]
+  }]
+}

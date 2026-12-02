@@ -1,0 +1,15 @@
+flowchart TD
+      Form[Repositories: URL + version + provider] --> Running[QUEUED / RUNNING: import, index, prepare, check]
+      Running --> Decision{Finding or reported failure?}
+      Running -->|Quota / setup error| Blocked[BLOCKED: read reason and resume]
+      Decision -->|No / unsupported execution| Report[Read analysis report and limitations]
+      Decision -->|Yes| Agents[Investigation: hypotheses, retrieval, frozen tests, authors A/B]
+      Agents -->|Insufficient evidence| Help[NEEDS_HUMAN: no eligible repair]
+      Agents --> Compare[Repair comparison: Podman checks + independent review]
+      Compare -->|Failed gates| Help
+      Compare -->|Eligible repair| Await[AWAITING_APPROVAL]
+      Await -->|Reject| Rejected[REJECTED: no publication]
+      Await -->|Approve| Checks{Exact hash, base SHA and permissions match?}
+      Checks -->|Yes| PR[PR_OPEN: fork branch + draft PR]
+      Checks -->|No| PubBlocked[PUBLICATION_BLOCKED]
+      PubBlocked -->|Changed source: start new analysis and approve new patch| Form

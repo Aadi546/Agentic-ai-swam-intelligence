@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2010" viewBox="0 0 2000 2010">
+<title>SIMPLIFIED HIGH-LEVEL ARCHITECTURE</title>
+<rect width="100%" height="100%" fill="#f7f9fd"/>
+<rect x="60" y="45" width="114" height="43" rx="12" fill="#e4ebf9" stroke="#e4ebf9" stroke-width="2"/>
+<text x="117" y="67.06" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#365fb0" text-anchor="middle">03 / GUIDE</text>
+<text x="60" y="149.28" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" fill="#15283e" text-anchor="start">SIMPLIFIED HIGH-LEVEL ARCHITECTURE</text>
+<text x="60" y="194.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#60718b" text-anchor="start">Read top to bottom. Agents propose; tools retrieve and test; a human authorises publication.</text>
+<polyline points="1000,360 1000,435" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1000.00,435.00 993.00,420.00 1007.00,420.00" fill="#72859e"/>
+<polyline points="1000,605 1000,690" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1000.00,690.00 993.00,675.00 1007.00,675.00" fill="#72859e"/>
+<polyline points="630,520 675,520 675,775 720,775" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="720.00,775.00 705.00,782.00 705.00,768.00" fill="#72859e"/>
+<polyline points="1370,520 1325,520 1325,775 1280,775" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1280.00,775.00 1295.00,768.00 1295.00,782.00" fill="#72859e"/>
+<polyline points="1000,890 1000,990" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1000.00,990.00 993.00,975.00 1007.00,975.00" fill="#72859e"/>
+<polyline points="350,605 350,990" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="350.00,990.00 343.00,975.00 357.00,975.00" fill="#72859e"/>
+<polyline points="720,1100 630,1100" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="630.00,1100.00 645.00,1093.00 645.00,1107.00" fill="#72859e"/>
+<polygon points="720.00,1100.00 705.00,1107.00 705.00,1093.00" fill="#72859e"/>
+<rect x="643.0" y="1052" width="64.0" height="35" rx="8" fill="#f7f9fd" stroke="#f7f9fd" stroke-width="2"/>
+<text x="675" y="1075.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#72859e" text-anchor="middle">RAG</text>
+<polyline points="1280,1100 1370,1100" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1370.00,1100.00 1355.00,1107.00 1355.00,1093.00" fill="#72859e"/>
+<polygon points="1280.00,1100.00 1295.00,1093.00 1295.00,1107.00" fill="#72859e"/>
+<rect x="1279.0" y="1052" width="92.0" height="35" rx="8" fill="#f7f9fd" stroke="#f7f9fd" stroke-width="2"/>
+<text x="1325" y="1075.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#72859e" text-anchor="middle">Checks</text>
+<polyline points="720,1195 680,1195 680,1470 630,1470" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="630.00,1470.00 645.00,1463.00 645.00,1477.00" fill="#72859e"/>
+<polygon points="720.00,1195.00 705.00,1202.00 705.00,1188.00" fill="#72859e"/>
+<polyline points="1280,1200 1325,1200 1325,1470 1370,1470" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1370.00,1470.00 1355.00,1477.00 1355.00,1463.00" fill="#72859e"/>
+<polygon points="1280.00,1200.00 1295.00,1193.00 1295.00,1207.00" fill="#72859e"/>
+<polyline points="1000,1240 1000,1370" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1000.00,1370.00 993.00,1355.00 1007.00,1355.00" fill="#72859e"/>
+<polyline points="1000,1580 1000,1720" fill="none" stroke="#36815a" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1000.00,1720.00 993.00,1705.00 1007.00,1705.00" fill="#36815a"/>
+<rect x="862.5" y="1627" width="275.0" height="35" rx="8" fill="#f7f9fd" stroke="#f7f9fd" stroke-width="2"/>
+<text x="1000" y="1650.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#36815a" text-anchor="middle">Approve + checks pass</text>
+<polyline points="720,1220 655,1220 655,1810 630,1810" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" stroke-dasharray="11 10"/>
+<polygon points="630.00,1810.00 645.00,1803.00 645.00,1817.00" fill="#72859e"/>
+<polyline points="1280,1535 1305,1535 1305,1810 1370,1810" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" stroke-dasharray="11 10"/>
+<polygon points="1370.00,1810.00 1355.00,1817.00 1355.00,1803.00" fill="#72859e"/>
+<rect x="720" y="250" width="560" height="115" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="720" y="245" width="560" height="115" rx="20" fill="#edf3ff" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="737" y="267" width="6" height="71" rx="3" fill="#365fb0" stroke="#365fb0" stroke-width="2"/>
+<text x="1000.0" y="293.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#365fb0" text-anchor="middle">Developer / operator</text>
+<text x="1000.0" y="338.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Choose a repository; review results</text>
+<rect x="720" y="440" width="560" height="170" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="720" y="435" width="560" height="170" rx="20" fill="#edf3ff" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="737" y="457" width="6" height="126" rx="3" fill="#365fb0" stroke="#365fb0" stroke-width="2"/>
+<text x="1000.0" y="483.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#365fb0" text-anchor="middle">Streamlit website</text>
+<text x="1000.0" y="528.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Repositories → Investigation</text>
+<text x="1000.0" y="562.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Repair comparison → Approval</text>
+<rect x="60" y="440" width="570" height="170" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="60" y="435" width="570" height="170" rx="20" fill="#edf3ff" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="77" y="457" width="6" height="126" rx="3" fill="#365fb0" stroke="#365fb0" stroke-width="2"/>
+<text x="345.0" y="483.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#365fb0" text-anchor="middle">GitHub source and events</text>
+<text x="345.0" y="528.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Exact commits, docs, issues, PRs and CI</text>
+<text x="345.0" y="562.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">CLI sign-in / optional installed App</text>
+<rect x="1370" y="440" width="570" height="170" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="1370" y="435" width="570" height="170" rx="20" fill="#edf3ff" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="1387" y="457" width="6" height="126" rx="3" fill="#365fb0" stroke="#365fb0" stroke-width="2"/>
+<text x="1655.0" y="483.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#365fb0" text-anchor="middle">Connected runtime logs</text>
+<text x="1655.0" y="528.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Only explicitly connected services</text>
+<text x="1655.0" y="562.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Public source does not expose private logs</text>
+<rect x="720" y="695" width="560" height="200" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="720" y="690" width="560" height="200" rx="20" fill="#edf3ff" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="737" y="712" width="6" height="156" rx="3" fill="#365fb0" stroke="#365fb0" stroke-width="2"/>
+<text x="1000.0" y="738.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#365fb0" text-anchor="middle">Backend + durable queue</text>
+<text x="1000.0" y="783.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">FastAPI control API</text>
+<text x="1000.0" y="817.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Import / discovery / GitHub watcher</text>
+<text x="1000.0" y="851.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">One worker + runtime collector</text>
+<rect x="60" y="995" width="570" height="250" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="60" y="990" width="570" height="250" rx="20" fill="#eaf7f3" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="77" y="1012" width="6" height="206" rx="3" fill="#16877e" stroke="#16877e" stroke-width="2"/>
+<text x="345.0" y="1038.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#16877e" text-anchor="middle">Retrieval and memory</text>
+<text x="345.0" y="1083.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Code + docs + bounded GitHub history</text>
+<text x="345.0" y="1117.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Chroma vectors + SQLite full-text search</text>
+<text x="345.0" y="1151.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Local embeddings; versioned citations</text>
+<rect x="720" y="995" width="560" height="250" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="720" y="990" width="560" height="250" rx="20" fill="#f2edfc" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="737" y="1012" width="6" height="206" rx="3" fill="#7956b5" stroke="#7956b5" stroke-width="2"/>
+<text x="1000.0" y="1038.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#7956b5" text-anchor="middle">LangGraph agent team</text>
+<text x="1000.0" y="1083.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Triage + Hypothesis ↔ Retrieval</text>
+<text x="1000.0" y="1117.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Test → independent authors A / B</text>
+<text x="1000.0" y="1151.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Review → select eligible repair</text>
+<rect x="1370" y="995" width="570" height="250" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="1370" y="990" width="570" height="250" rx="20" fill="#fff5e5" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="1387" y="1012" width="6" height="206" rx="3" fill="#b87a23" stroke="#b87a23" stroke-width="2"/>
+<text x="1655.0" y="1038.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#b87a23" text-anchor="middle">Podman sandbox</text>
+<text x="1655.0" y="1083.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Prepare dependencies via registry proxy</text>
+<text x="1655.0" y="1117.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Offline Python / JS / TS / C++ checks</text>
+<text x="1655.0" y="1151.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Actual reproduction and repair results</text>
+<rect x="60" y="1375" width="570" height="210" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="60" y="1370" width="570" height="210" rx="20" fill="#f2edfc" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="77" y="1392" width="6" height="166" rx="3" fill="#7956b5" stroke="#7956b5" stroke-width="2"/>
+<text x="345.0" y="1418.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#7956b5" text-anchor="middle">Model gateway</text>
+<text x="345.0" y="1463.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Ollama locally</text>
+<text x="345.0" y="1497.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Groq / Gemini with repository consent</text>
+<text x="345.0" y="1531.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Structured output, budgets and retries</text>
+<rect x="720" y="1375" width="560" height="210" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="720" y="1370" width="560" height="210" rx="20" fill="#edf8ef" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="737" y="1392" width="6" height="166" rx="3" fill="#36815a" stroke="#36815a" stroke-width="2"/>
+<text x="1000.0" y="1418.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#36815a" text-anchor="middle">Human approval</text>
+<text x="1000.0" y="1463.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Review the exact diff and shared tests</text>
+<text x="1000.0" y="1497.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Approval belongs to this patch and run</text>
+<text x="1000.0" y="1531.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Check candidate hash and source version</text>
+<rect x="1370" y="1375" width="570" height="210" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="1370" y="1370" width="570" height="210" rx="20" fill="#eaf7f3" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="1387" y="1392" width="6" height="166" rx="3" fill="#16877e" stroke="#16877e" stroke-width="2"/>
+<text x="1655.0" y="1418.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#16877e" text-anchor="middle">Persistent state</text>
+<text x="1655.0" y="1463.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">SQLite: jobs, checkpoints, events, quotas</text>
+<text x="1655.0" y="1497.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Files: source, tests, patches and results</text>
+<text x="1655.0" y="1531.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">History, cancel / archive and approvals</text>
+<rect x="60" y="1725" width="570" height="185" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="60" y="1720" width="570" height="185" rx="20" fill="#f0f3f8" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="77" y="1742" width="6" height="141" rx="3" fill="#60718b" stroke="#60718b" stroke-width="2"/>
+<text x="345.0" y="1768.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#60718b" text-anchor="middle">Report / human help</text>
+<text x="345.0" y="1813.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">No confirmed defect, limited execution</text>
+<text x="345.0" y="1847.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">or no eligible repair → explain outcome</text>
+<rect x="720" y="1725" width="560" height="185" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="720" y="1720" width="560" height="185" rx="20" fill="#edf8ef" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="737" y="1742" width="6" height="141" rx="3" fill="#36815a" stroke="#36815a" stroke-width="2"/>
+<text x="1000.0" y="1768.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#36815a" text-anchor="middle">GitHub publication</text>
+<text x="1000.0" y="1812.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Matching commit + exact approval</text>
+<text x="1000.0" y="1845.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Fork branch → draft upstream PR</text>
+<text x="1000.0" y="1878.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">No automatic merge or deployment</text>
+<rect x="1370" y="1725" width="570" height="185" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="1370" y="1720" width="570" height="185" rx="20" fill="#fff5e5" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="1387" y="1742" width="6" height="141" rx="3" fill="#b87a23" stroke="#b87a23" stroke-width="2"/>
+<text x="1655.0" y="1768.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#b87a23" text-anchor="middle">Publication blocked</text>
+<text x="1655.0" y="1812.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Source changed or permissions failed</text>
+<text x="1655.0" y="1845.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Resolve the reason; changed code needs</text>
+<text x="1655.0" y="1878.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">fresh validation and approval</text>
+<text x="60" y="1975.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#60718b" text-anchor="start">The Monitor, verifier and selector are deterministic services. LLM roles run sequentially by default. No verified fix is guaranteed.</text>
+</svg>

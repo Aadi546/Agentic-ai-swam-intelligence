@@ -1,0 +1,17 @@
+# Swarm System Configuration
+
+swarm:
+  max_retries: 3
+  root_cause_confidence_threshold: 0.75
+  docker_sandbox_enabled: true
+  execution_timeout_seconds: 30
+
+rag:
+  persist_directory: "./data/chromadb"
+  embedding_model: "all-MiniLM-L6-v2"
+  collection_name: "sre_knowledge_base"
+  top_k_results: 3
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s [%(levelname)s] %(name)s: %(message)s"

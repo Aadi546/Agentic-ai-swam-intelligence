@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1980" viewBox="0 0 2000 1980">
+<title>YOUR JOURNEY THROUGH THE WEBSITE</title>
+<rect width="100%" height="100%" fill="#f7f9fd"/>
+<rect x="60" y="45" width="114" height="43" rx="12" fill="#e4ebf9" stroke="#e4ebf9" stroke-width="2"/>
+<text x="117" y="67.06" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#365fb0" text-anchor="middle">01 / GUIDE</text>
+<text x="60" y="149.28" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" fill="#15283e" text-anchor="start">YOUR JOURNEY THROUGH THE WEBSITE</text>
+<text x="60" y="194.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#60718b" text-anchor="start">A new run is a new investigation. An older or newer commit can both reach approval.</text>
+<rect x="60" y="250" width="410" height="130" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="60" y="245" width="410" height="130" rx="20" fill="#edf3ff" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="77" y="267" width="6" height="86" rx="3" fill="#365fb0" stroke="#365fb0" stroke-width="2"/>
+<text x="265.0" y="291.08" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#365fb0" text-anchor="middle">1 Repositories</text>
+<text x="265.0" y="332.92" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#354b65" text-anchor="middle">Choose code and start a run</text>
+<rect x="550" y="250" width="410" height="130" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="550" y="245" width="410" height="130" rx="20" fill="#edf3ff" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="567" y="267" width="6" height="86" rx="3" fill="#365fb0" stroke="#365fb0" stroke-width="2"/>
+<text x="755.0" y="291.08" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#365fb0" text-anchor="middle">2 Investigation</text>
+<text x="755.0" y="332.92" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#354b65" text-anchor="middle">Follow evidence and agents</text>
+<rect x="1040" y="250" width="410" height="130" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="1040" y="245" width="410" height="130" rx="20" fill="#edf3ff" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="1057" y="267" width="6" height="86" rx="3" fill="#365fb0" stroke="#365fb0" stroke-width="2"/>
+<text x="1245.0" y="291.08" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#365fb0" text-anchor="middle">3 Repair comparison</text>
+<text x="1245.0" y="332.92" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#354b65" text-anchor="middle">Compare checked candidates</text>
+<rect x="1530" y="250" width="410" height="130" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="1530" y="245" width="410" height="130" rx="20" fill="#edf3ff" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="1547" y="267" width="6" height="86" rx="3" fill="#365fb0" stroke="#365fb0" stroke-width="2"/>
+<text x="1735.0" y="291.08" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#365fb0" text-anchor="middle">4 Approval</text>
+<text x="1735.0" y="332.92" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#354b65" text-anchor="middle">Review the exact patch</text>
+<polyline points="470,310 550,310" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="550.00,310.00 535.00,317.00 535.00,303.00" fill="#72859e"/>
+<polyline points="960,310 1040,310" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1040.00,310.00 1025.00,317.00 1025.00,303.00" fill="#72859e"/>
+<polyline points="1450,310 1530,310" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1530.00,310.00 1515.00,317.00 1515.00,303.00" fill="#72859e"/>
+<polyline points="1000,540 1000,620" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1000.00,620.00 993.00,605.00 1007.00,605.00" fill="#72859e"/>
+<polyline points="1000,800 1000,855" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1000.00,855.00 993.00,840.00 1007.00,840.00" fill="#72859e"/>
+<polyline points="1000,1005 1000,1090" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1000.00,1090.00 993.00,1075.00 1007.00,1075.00" fill="#72859e"/>
+<rect x="930.0" y="1024" width="140.0" height="35" rx="8" fill="#f7f9fd" stroke="#f7f9fd" stroke-width="2"/>
+<text x="1000" y="1047.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#72859e" text-anchor="middle">Investigate</text>
+<polyline points="720,930 630,930" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="630.00,930.00 645.00,923.00 645.00,937.00" fill="#72859e"/>
+<rect x="646.0" y="887" width="48.0" height="35" rx="8" fill="#f7f9fd" stroke="#f7f9fd" stroke-width="2"/>
+<text x="670" y="910.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#72859e" text-anchor="middle">No</text>
+<polyline points="1280,710 1370,710" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1370.00,710.00 1355.00,717.00 1355.00,703.00" fill="#72859e"/>
+<rect x="1289.0" y="665" width="72.0" height="35" rx="8" fill="#f7f9fd" stroke="#f7f9fd" stroke-width="2"/>
+<text x="1325" y="688.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#72859e" text-anchor="middle">Error</text>
+<polyline points="720,1195 630,1195" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="630.00,1195.00 645.00,1188.00 645.00,1202.00" fill="#72859e"/>
+<rect x="628.0" y="1242" width="84.0" height="35" rx="8" fill="#f7f9fd" stroke="#f7f9fd" stroke-width="2"/>
+<text x="670" y="1265.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#72859e" text-anchor="middle">No fix</text>
+<polyline points="1000,1290 1000,1355" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1000.00,1355.00 993.00,1340.00 1007.00,1340.00" fill="#72859e"/>
+<polyline points="1000,1505 1000,1580" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1000.00,1580.00 993.00,1565.00 1007.00,1565.00" fill="#72859e"/>
+<rect x="901.5078125" y="1520" width="196.984375" height="35" rx="8" fill="#f7f9fd" stroke="#f7f9fd" stroke-width="2"/>
+<text x="1000" y="1543.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#72859e" text-anchor="middle">Pass + accepted</text>
+<polyline points="720,1430 675,1430 675,1235 630,1235" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" stroke-dasharray="11 10"/>
+<polygon points="630.00,1235.00 645.00,1228.00 645.00,1242.00" fill="#72859e"/>
+<polyline points="720,1660 630,1660" fill="none" stroke="#72859e" stroke-width="4" stroke-linejoin="round" />
+<polygon points="630.00,1660.00 645.00,1653.00 645.00,1667.00" fill="#72859e"/>
+<rect x="628.0078125" y="1612" width="83.984375" height="35" rx="8" fill="#f7f9fd" stroke="#f7f9fd" stroke-width="2"/>
+<text x="670" y="1635.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#72859e" text-anchor="middle">Reject</text>
+<polyline points="1280,1660 1370,1660" fill="none" stroke="#36815a" stroke-width="4" stroke-linejoin="round" />
+<polygon points="1370.00,1660.00 1355.00,1667.00 1355.00,1653.00" fill="#36815a"/>
+<rect x="1271.0" y="1612" width="112.0" height="35" rx="8" fill="#f7f9fd" stroke="#f7f9fd" stroke-width="2"/>
+<text x="1327" y="1635.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#36815a" text-anchor="middle">Approve</text>
+<rect x="720" y="425" width="560" height="120" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="720" y="420" width="560" height="120" rx="20" fill="#edf3ff" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="737" y="442" width="6" height="76" rx="3" fill="#365fb0" stroke="#365fb0" stroke-width="2"/>
+<text x="1000.0" y="468.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#365fb0" text-anchor="middle">Submit repository</text>
+<text x="1000.0" y="513.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">URL + branch / commit + provider</text>
+<rect x="720" y="625" width="560" height="180" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="720" y="620" width="560" height="180" rx="20" fill="#edf3ff" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="737" y="642" width="6" height="136" rx="3" fill="#365fb0" stroke="#365fb0" stroke-width="2"/>
+<text x="1000.0" y="668.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#365fb0" text-anchor="middle">QUEUED → RUNNING</text>
+<text x="1000.0" y="713.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Import → index → prepare environment</text>
+<text x="1000.0" y="747.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Run the available baseline checks</text>
+<polygon points="1000,855.0 1280.0,930 1000,1005.0 720.0,930" fill="#fff5e5" stroke="#b87a23" stroke-width="3"/>
+<text x="1000" y="921.08" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#97601b" text-anchor="middle">Finding or failure?</text>
+<text x="1000" y="956.78" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#805f34" text-anchor="middle">An AI suspicion is not yet a proven bug</text>
+<rect x="60" y="845" width="570" height="185" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="60" y="840" width="570" height="185" rx="20" fill="#eaf7f3" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="77" y="862" width="6" height="141" rx="3" fill="#16877e" stroke="#16877e" stroke-width="2"/>
+<text x="345.0" y="888.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#16877e" text-anchor="middle">Analysis report</text>
+<text x="345.0" y="932.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">No confirmed defect, or analysis-only</text>
+<text x="345.0" y="965.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Read coverage, findings and limitations</text>
+<text x="345.0" y="998.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">No repair approval at this point</text>
+<rect x="1370" y="625" width="570" height="180" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="1370" y="620" width="570" height="180" rx="20" fill="#fff5e5" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="1387" y="642" width="6" height="136" rx="3" fill="#b87a23" stroke="#b87a23" stroke-width="2"/>
+<text x="1655.0" y="668.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#b87a23" text-anchor="middle">BLOCKED</text>
+<text x="1655.0" y="713.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Quota or an unrecoverable setup error</text>
+<text x="1655.0" y="747.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">Read the reason; resolve it and resume</text>
+<rect x="720" y="1095" width="560" height="200" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="720" y="1090" width="560" height="200" rx="20" fill="#f2edfc" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="737" y="1112" width="6" height="156" rx="3" fill="#7956b5" stroke="#7956b5" stroke-width="2"/>
+<text x="1000.0" y="1138.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#7956b5" text-anchor="middle">Agents investigate</text>
+<text x="1000.0" y="1182.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Triage → hypotheses ↔ retrieval</text>
+<text x="1000.0" y="1215.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Test Agent freezes reproduction checks</text>
+<text x="1000.0" y="1248.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Independent authors A and B propose fixes</text>
+<rect x="60" y="1095" width="570" height="200" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="60" y="1090" width="570" height="200" rx="20" fill="#fff5e5" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="77" y="1112" width="6" height="156" rx="3" fill="#b87a23" stroke="#b87a23" stroke-width="2"/>
+<text x="345.0" y="1138.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#b87a23" text-anchor="middle">NEEDS_HUMAN</text>
+<text x="345.0" y="1182.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Cause not established, or repairs failed</text>
+<text x="345.0" y="1215.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">No eligible repair was produced</text>
+<text x="345.0" y="1248.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Later agents may not have been reached</text>
+<rect x="720" y="1360" width="560" height="150" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="720" y="1355" width="560" height="150" rx="20" fill="#f2edfc" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="737" y="1377" width="6" height="106" rx="3" fill="#7956b5" stroke="#7956b5" stroke-width="2"/>
+<text x="1000.0" y="1403.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#7956b5" text-anchor="middle">Repair comparison</text>
+<text x="1000.0" y="1447.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Podman checks + independent review</text>
+<text x="1000.0" y="1480.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Only an eligible patch moves forward</text>
+<rect x="720" y="1585" width="560" height="185" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="720" y="1580" width="560" height="185" rx="20" fill="#edf8ef" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="737" y="1602" width="6" height="141" rx="3" fill="#36815a" stroke="#36815a" stroke-width="2"/>
+<text x="1000.0" y="1628.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#36815a" text-anchor="middle">AWAITING_APPROVAL</text>
+<text x="1000.0" y="1672.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Inspect the patch, tests and destination</text>
+<text x="1000.0" y="1705.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">You choose Approve or Reject</text>
+<rect x="60" y="1585" width="570" height="185" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="60" y="1580" width="570" height="185" rx="20" fill="#f0f3f8" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="77" y="1602" width="6" height="141" rx="3" fill="#60718b" stroke="#60718b" stroke-width="2"/>
+<text x="345.0" y="1628.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#60718b" text-anchor="middle">REJECTED</text>
+<text x="345.0" y="1673.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">No publication is performed</text>
+<text x="345.0" y="1707.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#354b65" text-anchor="middle">The run stays available in history</text>
+<rect x="1370" y="1550" width="570" height="255" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="1370" y="1545" width="570" height="255" rx="20" fill="#edf8ef" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="1387" y="1567" width="6" height="211" rx="3" fill="#36815a" stroke="#36815a" stroke-width="2"/>
+<text x="1655.0" y="1593.66" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#36815a" text-anchor="middle">Publication checks</text>
+<text x="1655.0" y="1637.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Matching SHA / hash / permissions:</text>
+<text x="1655.0" y="1670.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">PR_OPEN → fork branch + draft PR</text>
+<text x="1655.0" y="1703.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">Changed source or permissions failure:</text>
+<text x="1655.0" y="1736.64" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#354b65" text-anchor="middle">PUBLICATION_BLOCKED → resolve first</text>
+<rect x="60" y="1845" width="1880" height="115" rx="20" fill="#e7ecf4" stroke="#e7ecf4" stroke-width="2"/>
+<rect x="60" y="1840" width="1880" height="115" rx="20" fill="#f0f3f8" stroke="#cbd6e5" stroke-width="2"/>
+<rect x="77" y="1862" width="6" height="71" rx="3" fill="#60718b" stroke="#60718b" stroke-width="2"/>
+<text x="1000.0" y="1883.50" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700" fill="#60718b" text-anchor="middle">Optional controls</text>
+<text x="1000.0" y="1925.78" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#354b65" text-anchor="middle">Watch = future changes while app runs • Live updates = screen only • Cancel = stop work • Hide / restore = history</text>
+</svg>

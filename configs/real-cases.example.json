@@ -1,0 +1,12 @@
+[
+  {
+    "id": "cmdline-max-macro",
+    "repository": "tanakh/cmdline",
+    "sha": "e4cd007fb8f0314002d9a5b4d82939106e4144e4",
+    "objective": "The public cmdline.h header should compile after platform headers that define a function-like max macro. Preserve normal integer option parsing and usage generation. Investigate a macro compatibility compile failure; do not change platform headers or tests.",
+    "provenance": "https://github.com/tanakh/cmdline/issues/13. The report identifies a genuine upstream compatibility defect. Evaluation indexes only history available at the pinned commit; the later issue and proposed solution are not supplied to agents. GCC reproduces the macro condition; native MSVC behavior is not measured.",
+    "private_tests": {
+      "tests/test_private_macro.cpp": "#include <bits/stdc++.h>\n#include <cxxabi.h>\n#define max(a,b) (((a)>(b))?(a):(b))\n#include \"cmdline.h\"\n#undef max\nint main() {\n  cmdline::parser p;\n  p.add<int>(\"count\", 'c', \"count\", false, 2);\n  const char *args[] = {\"app\", \"--count\", \"7\"};\n  assert(p.parse(3, args));\n  assert(p.get<int>(\"count\") == 7);\n  assert(!p.usage().empty());\n}\n"
+    }
+  }
+]

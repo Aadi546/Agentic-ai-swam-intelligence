@@ -1,0 +1,5 @@
+# Core application dependencies are version-pinned separately.
+-r requirements-platform.txt
+
+# Optional semantic retrieval (enable only after caching the embedding model locally).
+# Install chromadb and sentence-transformers separately if needed.
